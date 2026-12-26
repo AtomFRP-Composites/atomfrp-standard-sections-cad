@@ -12,7 +12,6 @@ Open-access neutral **STEP (AP214)** 3D CAD models and section property referenc
 
 1. **`step-models/` (31 Flagship STEP Files across all 26 Categories)**: Clean, watertight single-solid `.stp` files ready for direct import into SolidWorks, NX, Creo, CATIA, Fusion, Onshape and FreeCAD.
 2. **`section-properties.csv` (488 Standard Sizes)**: Complete dimensional table, bounding boxes, solid volumes, reference mass estimates (`1.55 g/cm³` CFRP / `1.90 g/cm³` GRP reference) and direct product page links for all 488 catalogued sizes.
-3. **`PLATFORM-UPLOAD-COPY.md`**: Ready-to-paste model descriptions and backlink tags for GrabCAD, 3D ContentCentral and Onshape Public.
 
 ## Product Categories & Direct Links
 
